@@ -27,7 +27,7 @@ public class Main {
                         436.8)
 
         };
-//test
+
         for (Vehicle vehicle : vehicles) {
             if (vehicle instanceof Truck) {
                 Truck truck = (Truck) vehicle;
