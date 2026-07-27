@@ -24,13 +24,18 @@ public class Main {
                         "General Electric GE90-115B",
                         14,
                         2,
-                        436.8)
+                        436.8),
+                new Car ("Ford",
+                        "Raptor",
+                        "5.2 displacement",
+                        4,
+                        "PNC 1234",
+                        Car.WheelDrive.FOUR_WHEEL_DRIVE)
 
         };
-//TEST
+
         for (Vehicle vehicle : vehicles) {
-            if (vehicle instanceof Truck) {
-                Truck truck = (Truck) vehicle;
+            if (vehicle instanceof Truck truck) {
                 truck.setTruckType(Truck.TruckType.SIXTEEN_WHEELER);
             }
             vehicle.displayInformation();
