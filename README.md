@@ -1,0 +1,2 @@
+# VehicleTypesInheritanceAbstraction
+Practice for OOP
