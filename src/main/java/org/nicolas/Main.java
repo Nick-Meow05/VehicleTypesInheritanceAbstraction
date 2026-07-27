@@ -33,7 +33,7 @@ public class Main {
                         Car.WheelDrive.FOUR_WHEEL_DRIVE)
 
         };
-//test
+
         for (Vehicle vehicle : vehicles) {
             if (vehicle instanceof Truck truck) {
                 truck.setTruckType(Truck.TruckType.SIXTEEN_WHEELER);
